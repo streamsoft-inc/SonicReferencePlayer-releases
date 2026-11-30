@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.68](#v0-1-68)** — 2026-11-30
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.67](#v0-1-67)** — 2026-11-26
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.66](#v0-1-66)** — 2026-11-26
@@ -141,6 +143,41 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-68"></a>
+## 0.1.68 — 2026-11-30
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **The time display moved to the button row**, between the file buttons and the transport. The album now has the room it
+  used to share with the time. The left buttons are narrower to make the space (70 px each, Assemble Album 100); **Open EDL**
+  reads **EDL**.
+- **Triangles on the Overview, the Measurement and the album.** Closed, a column is only its triangle and everything to its
+  right moves left. The Overview and the Measurement never change size, and the meters sit centred in the room that is left.
+- **The Monitor meters match the Desk meters**: the same column width, the same height and the same names, numbers,
+  read-outs and Solo / Mute. The Solo / Mute letters show on narrow buttons (the "M" no longer reads "..").
+- **Auro's monitor configurations are offered for every file**, not only Auro material. One your Assign Speakers map cannot
+  carry (Auro 13.1 needs a height-centre and a top) is **shown greyed**, and a layout the map cannot carry now uses its own
+  outputs: 1 to its last speaker, in its own order, until you set them with Monitor > Speaker Layout.
+- **A WAVE file with no .wav name** (no extension, or named like `Wave.1`) opens: it is recognised by what is inside it.
+- **Auro-Cx is not supported at this time.** The Player says so and does not add the file.
+- **Artist Connection library:** the first row can now be selected, and an Auro file shows the Auro logo instead of the
+  word.
+
+Everything in 0.1.67 is included. The User Guide describes the changes.
+
+---
+
+**What we would like to hear from testers**
+
+- Whether the Monitor meters now line up with the Desk meters at every window size.
+- Whether Auro 13.1 and the other Auro configurations play on the outputs you expect once you set them.
+
+[Back to the list of versions](#versions)
 
 ---
 
