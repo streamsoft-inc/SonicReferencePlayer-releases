@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.69](#v0-1-69)** — 2026-12-02
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.68](#v0-1-68)** — 2026-11-30
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.67](#v0-1-67)** — 2026-11-26
@@ -143,6 +145,29 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-69"></a>
+## 0.1.69 — 2026-12-02
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Streamed files** (Artist Connection and AC Connect) show their sample rate, bit depth, channels and length in the file
+  list, read from the stream's header, instead of only "streaming".
+- **Auro's configurations in the Speaker Layout dialog**, as in the Monitor menu, for every file.
+
+Everything in 0.1.68 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Whether a streamed file's details match the file.
+
+[Back to the list of versions](#versions)
 
 ---
 
