@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.70](#v0-1-70)** — 2026-12-02
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.69](#v0-1-69)** — 2026-12-02
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.68](#v0-1-68)** — 2026-11-30
@@ -145,6 +147,29 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-70"></a>
+## 0.1.70 — 2026-12-02
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **The Speaker Layout dialog chooses the layout and the naming only.** Outputs are set in **Assign Speakers**, which the
+  dialog now opens with a button. The output rows, Order, Incremental Outputs and saved names are gone. The Source
+  Channels dialog keeps its rows, because it describes the file.
+
+Everything in 0.1.69 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Whether the Speaker Layout dialog plus Assign Speakers covers everything you used the output rows for.
+
+[Back to the list of versions](#versions)
 
 ---
 
