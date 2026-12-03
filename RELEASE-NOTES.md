@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.71](#v0-1-71)** — 2026-12-03
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.70](#v0-1-70)** — 2026-12-02
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.69](#v0-1-69)** — 2026-12-02
@@ -147,6 +149,29 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-71"></a>
+## 0.1.71 — 2026-12-03
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **Built on JUCE 9.0.5** (was 7.0.12). Everything should look and work as before; please report anything that does not,
+  especially text entry, windows and audio device setup.
+- The overview's "Bed configuration" row is now **Channel Configuration**.
+
+Everything in 0.1.70 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Anything that behaves differently from 0.1.70 (the JUCE 9 move touches the whole app).
+
+[Back to the list of versions](#versions)
 
 ---
 
