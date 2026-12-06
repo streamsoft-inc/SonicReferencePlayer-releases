@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.76](#v0-1-76)** — 2026-12-06
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.75](#v0-1-75)** — 2026-12-06
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.74](#v0-1-74)** — 2026-12-06
@@ -157,6 +159,28 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-76"></a>
+## 0.1.76 — 2026-12-06
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **OK is on the right, always.** On every dialog the affirmative button (OK, Save, Choose) is the rightmost, with
+  Cancel to its left.
+
+Everything in 0.1.75 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Do all the Player's dialogs and alerts show OK on the right?
+
+[Back to the list of versions](#versions)
 
 ---
 
