@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.77](#v0-1-77)** — 2026-12-08
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.76](#v0-1-76)** — 2026-12-06
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.75](#v0-1-75)** — 2026-12-06
@@ -159,6 +161,52 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-77"></a>
+## 0.1.77 — 2026-12-08
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Dither on Output** (Settings > General): Automatic, Off or On, and Dither Type. On dithers whenever the output is
+  an integer format, whatever the file and the processing. Automatic (the default) dithers when the sound is changed
+  (volume, processing, sample-rate conversion) or the file is finer than the device's output, for example a 32-bit
+  float file on a 24-bit device. A floating-point output is never dithered.
+- **A DITHER lamp** under DIRECT: lit while dithering; its tooltip gives the bit depth, type and mode.
+- **Source Channels: a third file order, WAVE (Microsoft):** L R C LFE, the rear pair before the side pair, then the
+  tops, for 5.1, 7.1, 5.1.4 and 7.1.4. SMPTE (the Dolby Atmos Renderer's input order) and Film (Pro Tools' order) as
+  before.
+
+### Changed
+
+- **The DIRECT lamp lights only when the file goes out exactly as it is:** no processing, no conversion to a shorter
+  word length, volume at 0 dB, no dither. When it is out, its tooltip says why. A 32-bit float MTFF on a 32-bit device
+  can now light it.
+
+### Fixed
+
+- **Meters and peak hold read low.** They saw about one block in 37 at 512 samples / 384 kHz. They now show the
+  highest sample of the last 100 ms. It is a sample peak: a true-peak reading can be a few tenths higher.
+- **Reset in the loudness pane no longer stops playback.**
+- **A file's channels follow the way your speakers are wired.** A multichannel file that does not say what its
+  channels are, and has as many channels as the Speaker Layout, is now read in the order Assign Speakers wires your
+  room, whatever that order is. A room wired with Lw/Rw on outputs 5 and 6 named those channels Lss/Rss and played them
+  there. A wiring not on outputs 1 to N still reads SMPTE.
+
+Everything in 0.1.76 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Do the peak hold values now agree with a meter you trust?
+- Play a 32-bit float file on a 24-bit device: is DITHER lit and DIRECT out, and does the tooltip say why?
+- If your room is wired in an order other than SMPTE: do an unlabelled file's rows match your speakers?
+
+[Back to the list of versions](#versions)
 
 ---
 
