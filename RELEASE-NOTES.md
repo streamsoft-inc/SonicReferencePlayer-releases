@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.79](#v0-1-79)** — 2026-12-10
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.78](#v0-1-78)** — 2026-12-10
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.77](#v0-1-77)** — 2026-12-08
@@ -163,6 +165,36 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-79"></a>
+## 0.1.79 — 2026-12-10
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **One Settings window.** **Sonic Reference Player ▸ Application Settings…** opens a single window with a list on
+  the left: **Application** opens to **General**, **Speakers**, **Accounts** and **Name Tags**. Click a name to show its
+  page. **Find**, bottom left, narrows the list by name. There is no OK, Cancel or Apply: a change takes effect as you
+  make it, and **Close** just closes the window. Audio I/O stays its own window. The window keeps one size, however
+  tall the page.
+- **Drag the top half taller.** Drag the white line under the top half of the window (Overview, Measure, album, meters)
+  downward, up to half the window's height. The meters grow taller, never wider, and the album stays centred.
+  Double-click the line to put it back. The height is remembered.
+
+Everything in 0.1.78 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Open Settings: does each page (General, Speakers, Accounts, Name Tags) look and work as before?
+- Drag the white line under the top half down: do the meters grow taller and the album stay in the middle? Does the
+  lower half still read well at half height?
+
+[Back to the list of versions](#versions)
 
 ---
 
