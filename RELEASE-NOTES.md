@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.81](#v0-1-81)** — 2026-12-10
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.80](#v0-1-80)** — 2026-12-10
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.79](#v0-1-79)** — 2026-12-10
@@ -167,6 +169,37 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-81"></a>
+## 0.1.81 — 2026-12-10
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **DSD to a DSD DAC (DoP).** In **Audio I/O Settings**, tick **Play DSD as DoP** for your DAC (USB, FireWire, Thunderbolt or PCI interfaces only; off by default). DSF files on your Mac then go to the DAC as DSD itself, and the **DIRECT** lamp reads **DoP**. Use the DAC's own volume; the fader, dither, fades and meters do not apply. If the DAC cannot take the rate, the file plays converted to PCM as before. Checked bit for bit through a loopback, not yet on a real DSD DAC.
+- **Enable USB Volume Control.** Also in **Audio I/O Settings**, per device: the main fader moves the DAC's own volume for every file, and the DAC's knob moves the fader. The audio leaves the Player untouched.
+- **A main fader level per file.** The fader remembers its level for each file in the list and puts it back when you select the file again. A louder remembered level is applied only when the file starts playing. Saved with the list, never in the file.
+
+### Changed
+
+- **Auro-Matic Upmix now upmixes stereo** onto a wider room, too. Never mono, and never binaural material.
+- **Dolby TrueHD, DTS and Auro-Cx are off by default.** Opening such a file shows a warning (with "Do not show this again"); an MKV with another playable stream opens on that stream. PASS is off with them. Hold **Ctrl-Shift** at launch to turn them on for one run.
+- **Raw `.mlp` / `.thd` TrueHD files** can be read, only while that switch is on.
+
+Everything in 0.1.80 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- If you have a DSD DAC: does **Play DSD as DoP** show DSD on the DAC, and does the lamp read DoP? Does the DAC play hiss?
+- With **Enable USB Volume Control**, does the fader follow the DAC's knob, and the other way round?
+- Does stereo on a wider room now fill the room with the upmix, and does the DIRECT lamp read UPMIX?
+
+[Back to the list of versions](#versions)
 
 ---
 
