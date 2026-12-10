@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.78](#v0-1-78)** — 2026-12-10
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.77](#v0-1-77)** — 2026-12-08
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.76](#v0-1-76)** — 2026-12-06
@@ -161,6 +163,67 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-78"></a>
+## 0.1.78 — 2026-12-10
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Auro-Matic Upmix, on by default.** Surround material fills a larger room: a 5.1 or 7.1 file on a 7.1.4 room comes
+  out of every speaker, heights included. It runs only when the material is surround or wider (never stereo), your room
+  has more speakers than the material and every one of its speakers, and Auro can render both layouts (not 9.1.4 or
+  9.1.6). Speakers only: on headphones the material plays as authored. While it runs the DIRECT lamp reads **UPMIX**.
+  Listening only: never in Measure, the Delivery Check or an export. Untick it in Assign Speakers.
+- **Assign Speakers is the room setup.** Per output device: the room's **Layout** (how many speakers and where; nothing
+  is monitored wider), its **Names** (SMPTE or ITU-R), and which output each speaker is on. **TOP** shows the room from
+  above. **Presets…** adds Auro 9.1 to 13.1 (each sets the room too) and **My Setups**: save, rename and delete your
+  own rooms. Open it from the Monitor menu, Audio I/O Settings or Settings > Speakers.
+- **The Library window** (Windows > Library…): a Library tab (the files the Player has catalogued, with search) and a
+  Browse tab, on the file list's blue. Double-click to add files to the list.
+- **Upload to Artist Connection from the Player:** drag files from the Library window onto the Artist Connection pane,
+  or right-click files in the Library or the file list and choose **Upload to <studio>**.
+- **A Windows menu:** Library…, Video, Objects.
+
+### Changed
+
+- **The window:** never smaller than 1400 x 800. The top half (Overview, Measure, album, meters) keeps its size and is
+  spaced across the width; the meters stay together at the right and never resize. The lower half grows, its text and
+  waveforms zooming with it up to a window 1200 tall. A closed column shows its name down its strip. The album column
+  is 250 wide, wider while it shows a picture. The loudness column is now **Measure**.
+- **The Monitor menu:** **Native** (was Follow File), then only the layouts narrower than your room, for fold-down
+  checks, **Passthrough** (was Send Auro-3D Undecoded), Assign Speakers… and Audio I/O…. A wider layout is chosen as
+  the room in Assign Speakers.
+- **Settings > Speakers** holds Assign Speakers… and the binaural settings; the layout and naming moved to Assign
+  Speakers.
+- **DITHER is a button with two modes, AUTO and OFF**, lit green only while dithering. Settings > General > Dither on
+  Output is Automatic or Off (a saved On reads as Automatic).
+- **A 32-bit integer output is not dithered,** as a floating-point one is not: the Player's 32-bit float reaches it with
+  nothing lost. The device's word length is now read from its output, not its input.
+- **The Files button** (was Open) shows the file list; open files with File > Open… or by dropping them. The Save button
+  is hidden (File > Save Playlist… stays), and File > Export is hidden for now.
+- **The Artist Connection button is always shown.** Signed out, the pane shows how to sign in or create a free account,
+  with Sign In…. Signed in, its buttons are New Folder… and Create Album… top left, Open in Portal and Refresh top
+  right, Upload… bottom left, and Studio: <name>, Switch Studio and Sign Out bottom right.
+- **A streamed file is read when it is added,** so an Auro-3D, Auro-Cx or ADM file shows what it is in the list at once.
+- **The channel list's Out column is narrower,** leaving more room for the waveform.
+- **"Auro-3D" reads AURO-3D** on screen.
+
+Everything in 0.1.77 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Play a 5.1 file with your room set to 7.1.4 in Assign Speakers: does it fill the room, and does DIRECT read UPMIX?
+- Set your room in Assign Speakers: is the Monitor menu now the right list for you?
+- Resize the window: do the top half and the meters stay put while the lists grow?
+- On a 32-bit device, is DITHER grey?
+
+[Back to the list of versions](#versions)
 
 ---
 
