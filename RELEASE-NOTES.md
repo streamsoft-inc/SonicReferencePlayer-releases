@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.80](#v0-1-80)** — 2026-12-10
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.79](#v0-1-79)** — 2026-12-10
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.78](#v0-1-78)** — 2026-12-10
@@ -165,6 +167,28 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-80"></a>
+## 0.1.80 — 2026-12-10
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **Settings.** The app menu item is now **Sonic Reference Player ▸ Settings…** (it was Application Settings…).
+  It opens the same Settings window, and Cmd-, still opens it.
+
+Everything in 0.1.79 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Does **Settings…** in the app menu (and Cmd-,) open the Settings window as before?
+
+[Back to the list of versions](#versions)
 
 ---
 
