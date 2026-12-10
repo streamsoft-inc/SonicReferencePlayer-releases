@@ -54,6 +54,7 @@
 <header><h1>Sonic Reference Player — Release Notes</h1></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v0-1-81"><span class="v">0.1.81</span><span class="d">2026-12-10</span></a></li>
 <li><a href="#v0-1-80"><span class="v">0.1.80</span><span class="d">2026-12-10</span></a></li>
 <li><a href="#v0-1-79"><span class="v">0.1.79</span><span class="d">2026-12-10</span></a></li>
 <li><a href="#v0-1-78"><span class="v">0.1.78</span><span class="d">2026-12-10</span></a></li>
@@ -138,6 +139,14 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v0-1-81"><h2>0.1.81 <span class="date">2026-12-10</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
+<ul><li><strong>DSD to a DSD DAC (DoP).</strong> In <strong>Audio I/O Settings</strong>, tick <strong>Play DSD as DoP</strong> for your DAC (USB, FireWire, Thunderbolt or PCI interfaces only; off by default). DSF files on your Mac then go to the DAC as DSD itself, and the <strong>DIRECT</strong> lamp reads <strong>DoP</strong>. Use the DAC's own volume; the fader, dither, fades and meters do not apply. If the DAC cannot take the rate, the file plays converted to PCM as before. Checked bit for bit through a loopback, not yet on a real DSD DAC.</li><li><strong>Enable USB Volume Control.</strong> Also in <strong>Audio I/O Settings</strong>, per device: the main fader moves the DAC's own volume for every file, and the DAC's knob moves the fader. The audio leaves the Player untouched.</li><li><p><strong>A main fader level per file.</strong> The fader remembers its level for each file in the list and puts it back when you select the file again. A louder remembered level is applied only when the file starts playing. Saved with the list, never in the file.</p></li></ul>
+<h3>Changed</h3>
+<ul><li><strong>Auro-Matic Upmix now upmixes stereo</strong> onto a wider room, too. Never mono, and never binaural material.</li><li><strong>Dolby TrueHD, DTS and Auro-Cx are off by default.</strong> Opening such a file shows a warning (with "Do not show this again"); an MKV with another playable stream opens on that stream. PASS is off with them. Hold <strong>Ctrl-Shift</strong> at launch to turn them on for one run.</li><li><p><strong>Raw <code>.mlp</code> / <code>.thd</code> TrueHD files</strong> can be read, only while that switch is on.</p></li></ul>
+<p>Everything in 0.1.80 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>If you have a DSD DAC: does <strong>Play DSD as DoP</strong> show DSD on the DAC, and does the lamp read DoP? Does the DAC play hiss?</li><li>With <strong>Enable USB Volume Control</strong>, does the fader follow the DAC's knob, and the other way round?</li><li>Does stereo on a wider room now fill the room with the upmix, and does the DIRECT lamp read UPMIX?</li></ul></details></section>
 <section id="v0-1-80"><h2>0.1.80 <span class="date">2026-12-10</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Changed</h3>
 <ul><li><p><strong>Settings.</strong> The app menu item is now <strong>Sonic Reference Player ▸ Settings…</strong> (it was Application Settings…). It opens the same Settings window, and Cmd-, still opens it.</p></li></ul>
 <p>Everything in 0.1.79 is included.</p>
