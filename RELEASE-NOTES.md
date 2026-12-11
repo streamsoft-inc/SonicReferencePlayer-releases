@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.84](#v0-1-84)** — 2026-12-11
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.83](#v0-1-83)** — 2026-12-11
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.82](#v0-1-82)** — 2026-12-11
@@ -173,6 +175,30 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-84"></a>
+## 0.1.84 — 2026-12-11
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **Binaural with SOFA (HRTF) now plays the LFE**, 10 dB up and in both ears, not placed (as Apple and Dolby do).
+  Until now the SOFA renderer left the LFE out entirely. Apple and Auro handle the LFE themselves, unchanged.
+
+Everything in 0.1.83 is included: the SOFA (HRTF) level fix and Open… picking folders.
+
+---
+
+**What we would like to hear from testers**
+
+- With **Binaural** on and **SOFA (HRTF)**: is the level close to Apple's, and does the LFE sit right against it?
+- With **Auro** as the binaural renderer: is there any case with no sound? If so, please send the log
+  (**Help ▸ Log File…**) and say which file, its layout and sample rate.
+
+[Back to the list of versions](#versions)
 
 ---
 
