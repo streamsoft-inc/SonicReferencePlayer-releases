@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.85](#v0-1-85)** — 2026-12-11
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.84](#v0-1-84)** — 2026-12-11
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.83](#v0-1-83)** — 2026-12-11
@@ -175,6 +177,53 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-85"></a>
+## 0.1.85 — 2026-12-11
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Gapless between streamed tracks.** Albums played from the Pure Audio Streaming app over AC Connect, and
+  Artist Connection tracks in the file list, now run from one track into the next without a gap, as files on
+  disk always have. The start of the next track is read ahead while the current one plays. If the network has
+  not delivered it by the end of the track, playback pauses briefly in silence and the next track starts on its
+  first sample, instead of a gap with a click.
+- **AURO-3D albums join cleanly when streamed.** The last few milliseconds of each track now decode correctly
+  into the next track, so there is no tick at the join.
+- **The phone shows the next track at the moment of the join.**
+- **The headphone button has a menu.** Right-click or Ctrl-click it to choose the binaural renderer. A plain
+  click still turns headphones on and off. SOFA is shown as PHRTF.
+
+### Fixed
+
+- **The Monitor could not be changed** after pinning it to Stereo with an AURO-3D file selected: the file was
+  decoded to stereo, looked like a stereo file, and the Monitor button disappeared. An AURO-3D file now always
+  keeps its Monitor button, and the Source menu (right-click or Ctrl-click Source) also opens the Monitor menu.
+- **Pause, seek and stop from the phone during a join** now act on the track actually playing.
+
+### For testers
+
+The log now says more about playback, to track down two problems we have seen but not yet explained:
+
+- **A track stopping part-way through over AC Connect**, after which the next one starts. If it happens, please
+  send the log (**Help ▸ Log File…**) and the time it happened.
+- **The Monitor setting changing by itself.** Every change is now logged with what caused it.
+
+Everything in 0.1.84 is included: the SOFA (HRTF) level fix, the LFE in SOFA binaural, and Open… picking folders.
+
+---
+
+**What we would like to hear from testers**
+
+- Play a whole album from the Pure Audio Streaming app: are the joins between tracks gapless, with no click or gap?
+- Do you ever hear a pause between two tracks? Please note which tracks and send the log.
+- AURO-3D albums especially: is there any tick at the joins?
+
+[Back to the list of versions](#versions)
 
 ---
 
