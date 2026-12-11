@@ -54,6 +54,7 @@
 <header><h1>Sonic Reference Player — Release Notes</h1></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v0-1-82"><span class="v">0.1.82</span><span class="d">2026-12-11</span></a></li>
 <li><a href="#v0-1-81"><span class="v">0.1.81</span><span class="d">2026-12-10</span></a></li>
 <li><a href="#v0-1-80"><span class="v">0.1.80</span><span class="d">2026-12-10</span></a></li>
 <li><a href="#v0-1-79"><span class="v">0.1.79</span><span class="d">2026-12-10</span></a></li>
@@ -139,6 +140,12 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v0-1-82"><h2>0.1.82 <span class="date">2026-12-11</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Changed</h3>
+<ul><li><p><strong>The Monitor menu lists your room's own layout, and the wider layouts greyed.</strong> Pinning your room's own layout plays a file that is narrower than the room on the whole room, where Native plays it on the file's own layout. Layouts wider than your room, or needing a speaker your room lacks, are shown greyed so you can see why they are out. Stereo material still lists nothing wider than stereo.</p></li></ul>
+<p>Everything in 0.1.81 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>On a 7.1.4 room, open the <strong>Monitor</strong> menu: is 7.1.4 listed and choosable, and are 9.1.6 and the other wider layouts greyed?</li><li>Pin 7.1.4 and play a 5.1 file: does it fill the room?</li></ul></details></section>
 <section id="v0-1-81"><h2>0.1.81 <span class="date">2026-12-10</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
 <ul><li><strong>DSD to a DSD DAC (DoP).</strong> In <strong>Audio I/O Settings</strong>, tick <strong>Play DSD as DoP</strong> for your DAC (USB, FireWire, Thunderbolt or PCI interfaces only; off by default). DSF files on your Mac then go to the DAC as DSD itself, and the <strong>DIRECT</strong> lamp reads <strong>DoP</strong>. Use the DAC's own volume; the fader, dither, fades and meters do not apply. If the DAC cannot take the rate, the file plays converted to PCM as before. Checked bit for bit through a loopback, not yet on a real DSD DAC.</li><li><strong>Enable USB Volume Control.</strong> Also in <strong>Audio I/O Settings</strong>, per device: the main fader moves the DAC's own volume for every file, and the DAC's knob moves the fader. The audio leaves the Player untouched.</li><li><p><strong>A main fader level per file.</strong> The fader remembers its level for each file in the list and puts it back when you select the file again. A louder remembered level is applied only when the file starts playing. Saved with the list, never in the file.</p></li></ul>
 <h3>Changed</h3>
