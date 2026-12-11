@@ -54,6 +54,7 @@
 <header><h1>Sonic Reference Player — Release Notes</h1></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v0-1-83"><span class="v">0.1.83</span><span class="d">2026-12-11</span></a></li>
 <li><a href="#v0-1-82"><span class="v">0.1.82</span><span class="d">2026-12-11</span></a></li>
 <li><a href="#v0-1-81"><span class="v">0.1.81</span><span class="d">2026-12-10</span></a></li>
 <li><a href="#v0-1-80"><span class="v">0.1.80</span><span class="d">2026-12-10</span></a></li>
@@ -140,6 +141,14 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v0-1-83"><h2>0.1.83 <span class="date">2026-12-11</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
+<ul><li><p><strong>Binaural with SOFA (HRTF) played far too loud.</strong> The HRTF file's level was set from a measurement below the head instead of straight ahead, so every direction came out 7 to 16 dB hot, by a different amount for each HRTF file. The level is now set so a speaker straight ahead reaches each ear at its own level; the five supplied HRTF files now play within about 3 dB of each other. SOFA is therefore much quieter than in 0.1.82.</p></li></ul>
+<h3>Changed</h3>
+<ul><li><p><strong>Open… picks folders too.</strong> File ▸ Open… (and the Preview's Open) now lets you choose folders as well as files, several at once. A folder brings all the audio inside it, sub-folders included, exactly as dropping it does. Choose a DDP folder to open the DDP image in it.</p></li></ul>
+<p>Everything in 0.1.82 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>With <strong>Binaural</strong> on and the renderer set to <strong>SOFA (HRTF)</strong>: is the level now close to Apple's? Try more than one HRTF file.</li><li>With the renderer set to <strong>Auro</strong>: is there still no sound? If so, please send the log (<strong>Help ▸ Log File…</strong>) and say which file, its layout and sample rate. The cause is not found yet.</li><li><strong>File ▸ Open…</strong>: choose a DDP folder, and a folder of masters.</li></ul></details></section>
 <section id="v0-1-82"><h2>0.1.82 <span class="date">2026-12-11</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Changed</h3>
 <ul><li><p><strong>The Monitor menu lists your room's own layout, and the wider layouts greyed.</strong> Pinning your room's own layout plays a file that is narrower than the room on the whole room, where Native plays it on the file's own layout. Layouts wider than your room, or needing a speaker your room lacks, are shown greyed so you can see why they are out. Stereo material still lists nothing wider than stereo.</p></li></ul>
 <p>Everything in 0.1.81 is included.</p>
