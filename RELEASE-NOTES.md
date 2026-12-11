@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.83](#v0-1-83)** — 2026-12-11
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.82](#v0-1-82)** — 2026-12-11
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.81](#v0-1-81)** — 2026-12-10
@@ -171,6 +173,40 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-83"></a>
+## 0.1.83 — 2026-12-11
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **Binaural with SOFA (HRTF) played far too loud.** The HRTF file's level was set from a measurement below the
+  head instead of straight ahead, so every direction came out 7 to 16 dB hot, by a different amount for each HRTF
+  file. The level is now set so a speaker straight ahead reaches each ear at its own level; the five supplied HRTF
+  files now play within about 3 dB of each other. SOFA is therefore much quieter than in 0.1.82.
+
+### Changed
+
+- **Open… picks folders too.** File ▸ Open… (and the Preview's Open) now lets you choose folders as well as files,
+  several at once. A folder brings all the audio inside it, sub-folders included, exactly as dropping it does. Choose
+  a DDP folder to open the DDP image in it.
+
+Everything in 0.1.82 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- With **Binaural** on and the renderer set to **SOFA (HRTF)**: is the level now close to Apple's? Try more than
+  one HRTF file.
+- With the renderer set to **Auro**: is there still no sound? If so, please send the log (**Help ▸ Log File…**)
+  and say which file, its layout and sample rate. The cause is not found yet.
+- **File ▸ Open…**: choose a DDP folder, and a folder of masters.
+
+[Back to the list of versions](#versions)
 
 ---
 
