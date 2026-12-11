@@ -54,6 +54,7 @@
 <header><h1>Sonic Reference Player — Release Notes</h1></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v0-1-84"><span class="v">0.1.84</span><span class="d">2026-12-11</span></a></li>
 <li><a href="#v0-1-83"><span class="v">0.1.83</span><span class="d">2026-12-11</span></a></li>
 <li><a href="#v0-1-82"><span class="v">0.1.82</span><span class="d">2026-12-11</span></a></li>
 <li><a href="#v0-1-81"><span class="v">0.1.81</span><span class="d">2026-12-10</span></a></li>
@@ -141,6 +142,12 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v0-1-84"><h2>0.1.84 <span class="date">2026-12-11</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
+<ul><li><p><strong>Binaural with SOFA (HRTF) now plays the LFE</strong>, 10 dB up and in both ears, not placed (as Apple and Dolby do). Until now the SOFA renderer left the LFE out entirely. Apple and Auro handle the LFE themselves, unchanged.</p></li></ul>
+<p>Everything in 0.1.83 is included: the SOFA (HRTF) level fix and Open… picking folders.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>With <strong>Binaural</strong> on and <strong>SOFA (HRTF)</strong>: is the level close to Apple's, and does the LFE sit right against it?</li><li>With <strong>Auro</strong> as the binaural renderer: is there any case with no sound? If so, please send the log (<strong>Help ▸ Log File…</strong>) and say which file, its layout and sample rate.</li></ul></details></section>
 <section id="v0-1-83"><h2>0.1.83 <span class="date">2026-12-11</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
 <ul><li><p><strong>Binaural with SOFA (HRTF) played far too loud.</strong> The HRTF file's level was set from a measurement below the head instead of straight ahead, so every direction came out 7 to 16 dB hot, by a different amount for each HRTF file. The level is now set so a speaker straight ahead reaches each ear at its own level; the five supplied HRTF files now play within about 3 dB of each other. SOFA is therefore much quieter than in 0.1.82.</p></li></ul>
 <h3>Changed</h3>
