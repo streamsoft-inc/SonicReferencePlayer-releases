@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.86](#v0-1-86)** — 2026-12-12
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.85](#v0-1-85)** — 2026-12-11
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.84](#v0-1-84)** — 2026-12-11
@@ -177,6 +179,36 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-86"></a>
+## 0.1.86 — 2026-12-12
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **No extra files in your audio folders.** The Player no longer writes anything beside your audio. Waveform caches
+  are kept in the app's own cache folder (up to 6 GB, oldest removed first) and metadata records in the app's own
+  folder, so a folder you share carries only your files. Caches an earlier version left beside audio are still read,
+  so nothing rescans. Read-only and network drives work as well as any other.
+- **Clear Cached Files...** (Settings ▸ Accounts) shows what the waveform cache holds and clears it, streamed files'
+  waveforms included; each waveform is drawn again the next time its file is opened. It can also sweep a folder you
+  choose for the `.data` files earlier versions left beside audio. Metadata records are never removed by it.
+- **AC Connect shows its cover after a relaunch**, and a line under the album says "AC Connect: <app name>" or
+  "device not connected".
+
+Everything in 0.1.85 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Open a few files: does anything appear beside them? Do waveforms still draw? Does Clear Cached Files... work?
+- After quitting and reopening during an AC Connect album, does the cover come back?
+
+[Back to the list of versions](#versions)
 
 ---
 
