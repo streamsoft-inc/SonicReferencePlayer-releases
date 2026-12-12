@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.87](#v0-1-87)** — 2026-12-12
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.86](#v0-1-86)** — 2026-12-12
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.85](#v0-1-85)** — 2026-12-11
@@ -182,6 +184,34 @@ Every release, newest first. Each links to its full notes below.
 
 ---
 
+<a name="v0-1-87"></a>
+## 0.1.87 — 2026-12-12
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **DDP images from HOFA CD-Burn open.** These sets name their track list file `PQDESCR` instead of `SD`, so the Player
+  found no tracks and the image did not open correctly. The Player now asks the set's own map which file holds the track
+  list, so the name no longer matters.
+
+Everything in 0.1.86 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Open a DDP folder made by HOFA CD-Burn: do all tracks, titles and ISRCs appear, and does it play from the right place?
+- Do DDP images from other tools still open as before?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
+
+---
+
 <a name="v0-1-86"></a>
 ## 0.1.86 — 2026-12-12
 
@@ -207,6 +237,10 @@ Everything in 0.1.85 is included.
 
 - Open a few files: does anything appear beside them? Do waveforms still draw? Does Clear Cached Files... work?
 - After quitting and reopening during an AC Connect album, does the cover come back?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
 
 [Back to the list of versions](#versions)
 
