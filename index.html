@@ -54,6 +54,7 @@
 <header><h1>Sonic Reference Player — Release Notes</h1></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v0-1-86"><span class="v">0.1.86</span><span class="d">2026-12-12</span></a></li>
 <li><a href="#v0-1-85"><span class="v">0.1.85</span><span class="d">2026-12-11</span></a></li>
 <li><a href="#v0-1-84"><span class="v">0.1.84</span><span class="d">2026-12-11</span></a></li>
 <li><a href="#v0-1-83"><span class="v">0.1.83</span><span class="d">2026-12-11</span></a></li>
@@ -143,6 +144,12 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v0-1-86"><h2>0.1.86 <span class="date">2026-12-12</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
+<ul><li><strong>No extra files in your audio folders.</strong> The Player no longer writes anything beside your audio. Waveform caches are kept in the app's own cache folder (up to 6 GB, oldest removed first) and metadata records in the app's own folder, so a folder you share carries only your files. Caches an earlier version left beside audio are still read, so nothing rescans. Read-only and network drives work as well as any other.</li><li><strong>Clear Cached Files...</strong> (Settings ▸ Accounts) shows what the waveform cache holds and clears it, streamed files' waveforms included; each waveform is drawn again the next time its file is opened. It can also sweep a folder you choose for the <code>.data</code> files earlier versions left beside audio. Metadata records are never removed by it.</li><li><p><strong>AC Connect shows its cover after a relaunch</strong>, and a line under the album says "AC Connect: &lt;app name&gt;" or "device not connected".</p></li></ul>
+<p>Everything in 0.1.85 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Open a few files: does anything appear beside them? Do waveforms still draw? Does Clear Cached Files... work?</li><li>After quitting and reopening during an AC Connect album, does the cover come back?</li></ul></details></section>
 <section id="v0-1-85"><h2>0.1.85 <span class="date">2026-12-11</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
 <ul><li><strong>Gapless between streamed tracks.</strong> Albums played from the Pure Audio Streaming app over AC Connect, and Artist Connection tracks in the file list, now run from one track into the next without a gap, as files on disk always have. The start of the next track is read ahead while the current one plays. If the network has not delivered it by the end of the track, playback pauses briefly in silence and the next track starts on its first sample, instead of a gap with a click.</li><li><strong>AURO-3D albums join cleanly when streamed.</strong> The last few milliseconds of each track now decode correctly into the next track, so there is no tick at the join.</li><li><strong>The phone shows the next track at the moment of the join.</strong></li><li><p><strong>The headphone button has a menu.</strong> Right-click or Ctrl-click it to choose the binaural renderer. A plain click still turns headphones on and off. SOFA is shown as PHRTF.</p></li></ul>
 <h3>Fixed</h3>
