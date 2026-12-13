@@ -54,6 +54,7 @@
 <header><h1>Sonic Reference Player — Release Notes</h1></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v0-1-88"><span class="v">0.1.88</span><span class="d">2026-12-13</span></a></li>
 <li><a href="#v0-1-87"><span class="v">0.1.87</span><span class="d">2026-12-12</span></a></li>
 <li><a href="#v0-1-86"><span class="v">0.1.86</span><span class="d">2026-12-12</span></a></li>
 <li><a href="#v0-1-85"><span class="v">0.1.85</span><span class="d">2026-12-11</span></a></li>
@@ -145,6 +146,18 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v0-1-88"><h2>0.1.88 <span class="date">2026-12-13</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>New</h3>
+<ul><li><strong>Headphones on their own outputs.</strong> Assign Speakers has a <strong>BIN</strong> page beside <strong>MON</strong>: choose the two outputs your headphones are on, and binaural plays there instead of outputs 1 and 2. Set per output device. The headphone button switches between the speakers and the headphones, as an A/B.</li><li><strong>Folders in the file list.</strong> A dropped or opened folder is one row with a triangle that opens and closes it. Each folder has its own album information and cover, and <strong>Write Album to Files...</strong> puts the album's title, artist, genre and cover into the files' own tags.</li><li><strong>Measure Album.</strong> Select two or more files, or a folder's row, and Measure gives the album's loudness: the files joined end to end, measured as one programme, with each song as a row of the report. Files at different sample rates ask first.</li><li><strong>File list text size</strong> (Settings ▸ General), 12 to 24 pt.</li><li><strong>CSV, Excel and DDEX files</strong> dropped on the metadata window are imported.</li><li><strong>PASS needs no FFmpeg any more</strong>, and is always available: Dolby Digital, Digital Plus and TrueHD files go into the list and can be sent to a receiver undecoded. Without PASS such a file warns when played.</li><li><strong>Audio I/O Settings: Set All / Clear All</strong> for outputs and inputs.</li><li><p><strong>A disc image's tracks as a table.</strong> The triangle on a DDP or MTFF row opens a table of its tracks: one row per track, and an Album row with the disc's own fields. Columns appear only where the disc states something. A DDP's CD-Text is read too (title, performer, songwriter, composer, arranger, message, genre, UPC and ISRC). Album Info is no longer filled in from a disc image.</p></li></ul>
+<h3>Changed</h3>
+<ul><li>Dialogs show the app's logo instead of the large icon; a warning adds a red "!".</li><li><p>An AURO-3D trademark notice is in About and the user guide.</p></li></ul>
+<h3>Fixed</h3>
+<ul><li><strong>AURO-3D on headphones (BIN) above 96 kHz.</strong> A 176.4, 192, 352.8 or 384 kHz file played silent on Binaural; it now plays.</li><li><p>Dropping a large folder no longer stalls the window (it scans with a progress bar), and closing a folder row no longer hangs.</p></li></ul>
+<p>Some of these were already in 0.1.87 but missing from its notes. Everything in 0.1.87 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Put your headphones on outputs other than 1 and 2 (Assign Speakers ▸ BIN): does binaural play there, and only there?</li><li>Drop an album folder and use Measure Album: does the album figure match what you expect?</li><li>Play a 352.8 or 384 kHz AURO-3D file on Binaural.</li><li><p>Open a DDP with CD-Text: are its titles, performers and ISRCs right in the table?</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v0-1-87"><h2>0.1.87 <span class="date">2026-12-12</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.</p><h3>Fixed</h3>
 <ul><li><p><strong>DDP images from HOFA CD-Burn open.</strong> These sets name their track list file <code>PQDESCR</code> instead of <code>SD</code>, so the Player found no tracks and the image did not open correctly. The Player now asks the set's own map which file holds the track list, so the name no longer matters.</p></li></ul>
 <p>Everything in 0.1.86 is included.</p>
