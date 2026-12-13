@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.88](#v0-1-88)** — 2026-12-13
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.87](#v0-1-87)** — 2026-12-12
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.86](#v0-1-86)** — 2026-12-12
@@ -181,6 +183,63 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-88"></a>
+## 0.1.88 — 2026-12-13
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Headphones on their own outputs.** Assign Speakers has a **BIN** page beside **MON**: choose the two outputs
+  your headphones are on, and binaural plays there instead of outputs 1 and 2. Set per output device. The headphone
+  button switches between the speakers and the headphones, as an A/B.
+- **Folders in the file list.** A dropped or opened folder is one row with a triangle that opens and closes it. Each
+  folder has its own album information and cover, and **Write Album to Files...** puts the album's title, artist,
+  genre and cover into the files' own tags.
+- **Measure Album.** Select two or more files, or a folder's row, and Measure gives the album's loudness: the files
+  joined end to end, measured as one programme, with each song as a row of the report. Files at different sample
+  rates ask first.
+- **File list text size** (Settings ▸ General), 12 to 24 pt.
+- **CSV, Excel and DDEX files** dropped on the metadata window are imported.
+- **PASS needs no FFmpeg any more**, and is always available: Dolby Digital, Digital Plus and TrueHD files go into
+  the list and can be sent to a receiver undecoded. Without PASS such a file warns when played.
+- **Audio I/O Settings: Set All / Clear All** for outputs and inputs.
+- **A disc image's tracks as a table.** The triangle on a DDP or MTFF row opens a table of its tracks: one row per
+  track, and an Album row with the disc's own fields. Columns appear only where the disc states something. A DDP's
+  CD-Text is read too (title, performer, songwriter, composer, arranger, message, genre, UPC and ISRC). Album Info
+  is no longer filled in from a disc image.
+
+### Changed
+
+- Dialogs show the app's logo instead of the large icon; a warning adds a red "!".
+- An AURO-3D trademark notice is in About and the user guide.
+
+### Fixed
+
+- **AURO-3D on headphones (BIN) above 96 kHz.** A 176.4, 192, 352.8 or 384 kHz file played silent on Binaural; it
+  now plays.
+- Dropping a large folder no longer stalls the window (it scans with a progress bar), and closing a folder row no
+  longer hangs.
+
+Some of these were already in 0.1.87 but missing from its notes. Everything in 0.1.87 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Put your headphones on outputs other than 1 and 2 (Assign Speakers ▸ BIN): does binaural play there, and only there?
+- Drop an album folder and use Measure Album: does the album figure match what you expect?
+- Play a 352.8 or 384 kHz AURO-3D file on Binaural.
+- Open a DDP with CD-Text: are its titles, performers and ISRCs right in the table?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
