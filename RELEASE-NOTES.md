@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.89](#v0-1-89)** — 2026-12-14
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.88](#v0-1-88)** — 2026-12-13
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.87](#v0-1-87)** — 2026-12-12
@@ -183,6 +185,37 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-89"></a>
+## 0.1.89 — 2026-12-14
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **The Player checks its licence before it plays.** At launch it reads the Sonic Reference Player Pro licence from
+  your iLok; until the first answer comes (a few seconds at most), Play shows "Checking licence..." and starts by
+  itself once the licence is found. Without the licence the Player opens, shows the licence message and does not
+  play.
+- Audio I/O Settings: the USB volume tooltip says to turn on USB volume in the DAC's own menu if the level does not
+  change.
+
+Everything in 0.1.88 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- With your iLok attached: does the Player start playing after "Checking licence...", and how long does it take?
+- Pull the iLok while playing and put it back: does the Player pause, and carry on afterwards?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
