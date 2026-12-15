@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.90](#v0-1-90)** — 2026-12-15
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.89](#v0-1-89)** — 2026-12-14
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.88](#v0-1-88)** — 2026-12-13
@@ -185,6 +187,37 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-90"></a>
+## 0.1.90 — 2026-12-15
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Cache Folder** (Settings ▸ General): choose where the Player keeps its cached files (waveforms, streamed audio,
+  MKV indexes and pictures). **Clear Cached Files** moved there and clears all of them except streamed audio, in the
+  old folder too.
+
+### Changed
+
+- Loudness figures and reports say "For review only, may not be acceptable for distribution."
+
+Everything in 0.1.89 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Choose a Cache Folder on another drive, quit and reopen: do waveforms and streams use it?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
