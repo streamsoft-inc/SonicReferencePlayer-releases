@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.91](#v0-1-91)** — 2026-12-15
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.90](#v0-1-90)** — 2026-12-15
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.89](#v0-1-89)** — 2026-12-14
@@ -187,6 +189,34 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-91"></a>
+## 0.1.91 — 2026-12-15
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **A movie with an Auro-Cx track and a binaural track plays its binaural track.** The Player does not decode
+  Auro-Cx, so such a file used to be refused as "not supported". It now opens and plays the movie's binaural
+  (stereo) audio, as Apple's own players do.
+
+Everything in 0.1.90 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- If you have a movie with Auro-Cx and binaural audio: does it open, and does it play the binaural mix in step with
+  the picture?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
