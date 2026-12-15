@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.92](#v0-1-92)** — 2026-12-15
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.91](#v0-1-91)** — 2026-12-15
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.90](#v0-1-90)** — 2026-12-15
@@ -189,6 +191,42 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-92"></a>
+## 0.1.92 — 2026-12-15
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **A movie with an Auro-Cx track and a binaural track lists both under its triangle.** Click the triangle at
+  the right-hand end of the row to see **Auro-Cx 7.1.4 (12 ch)** and **Binaural (PCM, 48 kHz)**; click a row
+  to play that track. The choice is kept for that file. The Auro-Cx row is greyed while Auro-Cx decoding is off.
+
+### Fixed
+
+- **Such a movie streamed from Artist Connection played its binaural track spread over the speakers.** The
+  binaural (stereo) audio was taken as ordinary stereo and upmixed by Auro-Matic. A binaural track is now shown
+  as **Binaural** under Source and is never upmixed onto speakers.
+- **A streamed movie's rows and its audio could come from different tracks.** The list showed 12 channels while
+  the stereo track played. Both now read the same track.
+
+Everything in 0.1.91 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- If you have a movie with Auro-Cx and binaural audio, on your Mac or streamed from Artist Connection: does it
+  play the binaural mix, does Source read Binaural, and does the speaker output stay at two channels (no UPMIX)?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
