@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.94](#v0-1-94)** — 2026-12-18
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.93](#v0-1-93)** — 2026-12-17
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.92](#v0-1-92)** — 2026-12-15
@@ -193,6 +195,33 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-94"></a>
+## 0.1.94 — 2026-12-18
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **The app crashed at launch when no iLok was attached.** It now opens the iLok activation window, where you can
+  insert your iLok or activate a licence. Pulling the iLok while the app is running still pauses playback and asks
+  you to insert it or quit.
+
+Everything in 0.1.93 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- With no iLok attached, does the app open the activation window instead of crashing?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
