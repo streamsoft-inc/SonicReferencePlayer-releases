@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.96](#v0-1-96)** — 2026-12-18
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.95](#v0-1-95)** — 2026-12-18
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.94](#v0-1-94)** — 2026-12-18
@@ -197,6 +199,36 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-96"></a>
+## 0.1.96 — 2026-12-18
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Fixed
+
+- **AC Connect: choosing another album on the phone plays the track you picked.** Switching albums from the Artist
+  Connection / Pure Audio Streaming app could start the album's next track instead of the one chosen. In the
+  moment between the track being read and its audio starting, the Player took the silence as the track having played
+  out and moved on. It now moves to the next track only when a track has really reached its end, and the phone shows
+  the track as loading until its audio starts.
+
+Everything in 0.1.95 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Play a track of one album from the phone, then pick a track of another album, a few times over (also near the end
+  of a track). Does it always start the track you picked?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
