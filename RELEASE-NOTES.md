@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.95](#v0-1-95)** — 2026-12-18
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.94](#v0-1-94)** — 2026-12-18
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.93](#v0-1-93)** — 2026-12-17
@@ -195,6 +197,33 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-95"></a>
+## 0.1.95 — 2026-12-18
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### Changed
+
+- **Audio I/O Settings shows the output device only.** The Player never used an input, but the window offered an
+  Input device and input channels, and picking one opened it for nothing. They are gone, and an input left from an
+  earlier setup is closed when the Player starts.
+
+Everything in 0.1.94 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Does Audio I/O Settings show only the output device, and does playback carry on as before?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
