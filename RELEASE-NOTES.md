@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.97](#v0-1-97)** — 2026-12-21
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.96](#v0-1-96)** — 2026-12-18
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.95](#v0-1-95)** — 2026-12-18
@@ -199,6 +201,59 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-97"></a>
+## 0.1.97 — 2026-12-21
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **|<< and >>| step through chapters and tracks.** >>| goes to the next chapter of a film (MKV) or the next track
+  of a disc image (MTFF, DDP), then to the next file in the list (played from its start if it was playing). |<< goes
+  to the chapter or track before, and within the first second of a file to the previous file.
+- **The binaural renderer you choose plays every file, AURO-3D included.** An AURO-3D file always used Auro's renderer
+  whatever was ticked, so switching between Auro, PHRTF and Apple Spatial Audio changed nothing on it. Now the ticked
+  renderer plays it. Apple Spatial Audio places Auro's own speaker names (Lb, HL, HLs, HC, T, Cs...) instead of
+  falling back to PHRTF.
+- **Cmd-W closes the window in front**: Settings, an alert or question (as its Cancel / No button), the Preview and any
+  other window.
+
+### Changed
+
+- **A film (MKV) with Dolby TrueHD or DTS audio shows its chapter rows** even when those codecs are not decoded (they
+  are off unless Ctrl-Shift is held at launch). The rows appear at once from the length the file states; the exact
+  length is then read from the whole file in the background (a progress bar the first time) and the rows are
+  redrawn. Clicking a chapter row plays from there.
+- **AC Connect** opens the Player without a question first, so the phone's first playlist is no longer refused.
+
+### Fixed
+
+- **Space stops PASS, DoP and Atmos playback.** It used to restart them.
+- **DoP and USB Volume ticks are kept per output device**, by the output device's name. With input and output on
+  different devices they were looked up under the input's name.
+- **Changing the audio device reports a failure.** "Change Device" says "Device Not Changed" and why, instead of
+  leaving you with the old device and no message.
+- **Settings > Keyboard Shortcuts opened behind the Settings window.** It now opens in front.
+
+Everything in 0.1.96 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Play an AURO-3D file on headphones and switch the binaural renderer between Auro, PHRTF and Apple Spatial Audio: does
+  it change the sound each time?
+- On a film with chapters, do |<< and >>| move chapter by chapter, then on to the next file?
+- With PASS or DoP playing, does Space stop it and stay stopped?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
