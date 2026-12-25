@@ -5,7 +5,7 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
-- **[0.1.100](#v0-1-100)** — 2026-12-25
+- **[1.0.100](#v1-0-100)** — 2026-12-25
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release brings together everything from test builds 0.1.98 and 0.1.99. It is mostly a correctness pass over playback, the file formats and the file list. Only the changes you can see or hear are listed. The main ones: - Dolby Atmos MP4 files play, through Apple's own renderer. - Loop 1 loops a selection, and a click in the waveform moves playback there. - Measure warns when a DSF fails Scarlet Book Annex D.3.
 - **[0.1.99](#v0-1-99)** — 2026-12-24
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
@@ -210,8 +210,8 @@ Every release, newest first. Each links to its full notes below.
 
 ---
 
-<a name="v0-1-100"></a>
-## 0.1.100 — 2026-12-25
+<a name="v1-0-100"></a>
+## 1.0.100 — 2026-12-25
 
 **Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release brings together everything from test builds 0.1.98 and 0.1.99. It is mostly a correctness pass over playback, the file formats and the file list. Only the changes you can see or hear are listed. The main ones: - **Dolby Atmos MP4 files play**, through Apple's own renderer. - **Loop 1 loops a selection**, and a click in the waveform moves playback there. - **Measure warns when a DSF fails Scarlet Book Annex D.3.**
 
