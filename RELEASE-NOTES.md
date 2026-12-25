@@ -5,6 +5,12 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[0.1.100](#v0-1-100)** — 2026-12-25
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release brings together everything from test builds 0.1.98 and 0.1.99. It is mostly a correctness pass over playback, the file formats and the file list. Only the changes you can see or hear are listed. The main ones: - Dolby Atmos MP4 files play, through Apple's own renderer. - Loop 1 loops a selection, and a click in the waveform moves playback there. - Measure warns when a DSF fails Scarlet Book Annex D.3.
+- **[0.1.99](#v0-1-99)** — 2026-12-24
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+- **[0.1.98](#v0-1-98)** — 2026-12-23
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release is mostly a correctness pass over playback, the file formats and the file list. Only the changes you can see or hear are listed.
 - **[0.1.97](#v0-1-97)** — 2026-12-21
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
 - **[0.1.96](#v0-1-96)** — 2026-12-18
@@ -201,6 +207,169 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v0-1-100"></a>
+## 0.1.100 — 2026-12-25
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release brings together everything from test builds 0.1.98 and 0.1.99. It is mostly a correctness pass over playback, the file formats and the file list. Only the changes you can see or hear are listed. The main ones: - **Dolby Atmos MP4 files play**, through Apple's own renderer. - **Loop 1 loops a selection**, and a click in the waveform moves playback there. - **Measure warns when a DSF fails Scarlet Book Annex D.3.**
+
+### New
+
+- **Dolby Atmos playback.** An MP4 whose Dolby Digital Plus carries Atmos plays through Apple's own Atmos renderer,
+  with its heights: select it and press Play, and the DIRECT lamp reads **ATMOS**. Set your speakers in Audio MIDI
+  Setup (Configure Speakers), which is what Apple renders to; without heights there the lamp is amber. Local MP4 files
+  only. See "Dolby Atmos" in the user guide.
+- **Apple Spatial Audio head tracking (AirPods):** a tick in the headphone menu while Apple Spatial Audio is the
+  binaural renderer. Listening only, off by default; renders are never head-tracked.
+- **Measure on a DSF warns when it fails Scarlet Book Annex D.3**, the maximum SACD audio peak level (Measure Album
+  too). It reads the DSD itself, which the meters cannot show: they read the PCM decoded from it. The warning names the
+  channel and the first places, and the Loudness Report has a section with each channel's result. It is only a warning,
+  and the file is not changed. DSD64 only: other rates say "Not checked".
+
+### Changed
+
+- **Clicking in the Layout list's waveform** moves playback there, and it plays on to the end of the file.
+- **Loop 1 loops a selection.** With Loop 1 on, drag a selection in the waveform and it loops at once; click to
+  clear it and the whole file loops again. Loop All still loops the tracks.
+- **A new look:** raised buttons, a shaded background behind the meters and transport, and with Binaural on the
+  meters sit beside the main fader.
+- **The headphone button names the renderer you are hearing** (Auro, PHRTF or Apple Spatial) while Binaural is
+  on. Its tooltip describes each one, and says so when another renderer had to be used.
+- **Auro plays 7.1.6, 9.1.4 and 9.1.6 on headphones**, folded to 7.1.4 first; PHRTF was used instead before.
+  Binaural exports of these layouts with Auro chosen use Auro too, so they sound different from earlier ones.
+- **Closing the metadata window with unsaved edits asks** whether to save them.
+- **A muted phone (AC Connect) is no longer remembered as the track's level**, so the track does not play silent
+  when chosen again.
+- **Binaural albums are not upmixed at the joins** between files.
+
+### Fixed
+
+- A file's measured loudness, or its rows, could be stored against another file when the selection moved while it
+  was being read or measured.
+- Removing a row that was not selected moved the selection and stopped playback.
+- Closing the Preview left PASS, DoP or Atmos playback running.
+- Saving metadata on a file could lose its Track Number, layout, imported extra columns or artwork, or write back
+  older values over newer ones.
+- Tag edits on WAV files could damage the file's chunk list or move its audio; they no longer do.
+- A gapless join could ignore DoP, Atmos or PASS for the next file, or join to a file that had been moved or removed.
+- Several faults in reading MP4, MKV (chapters, streams), DDP CD-Text and MTFF files, and in the stream cache.
+- AC Connect at quit: a rare crash on a slow connection, and a spurious "busy" message.
+- **An object in an ADM file that starts to move** could do so up to 64 samples late, depending on how the audio was divided
+  for playback or export. It now follows the object's keyframes exactly.
+
+Everything in 0.1.97 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Play an MP4 with Dolby Atmos: does the DIRECT lamp read ATMOS, and do you hear the heights?
+- Click in the waveform while playing, and drag a selection with Loop 1 on: does it do what you expect?
+- Listen to a 7.1.6 or 9.1.6 master on headphones with Auro: does the fold to 7.1.4 sound right?
+- Click through files quickly while one is still loading or measuring: does each file keep its own rows and loudness?
+- Edit a file's metadata and close the window without saving: are you asked?
+- Play a binaural album gaplessly: is anything upmixed at the joins?
+- Measure a DSD64 DSF you know passes Annex D.3, and one you know fails: is the answer right, and are the places right?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
+
+---
+
+<a name="v0-1-99"></a>
+## 0.1.99 — 2026-12-24
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon.
+
+### New
+
+- **Measure on a DSF warns when it fails Scarlet Book Annex D.3**, the maximum SACD audio peak level (Measure Album
+  too). It reads the DSD itself, which the meters cannot show: they read the PCM decoded from it. The warning names the
+  channel and the first places, and the Loudness Report has a section with each channel's result. It is only a warning,
+  and the file is not changed. DSD64 only: other rates say "Not checked".
+
+Everything in test build 0.1.98 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Measure a DSD64 DSF you know passes Annex D.3, and one you know fails: is the answer right, and are the places right?
+- Measure a DSD128 DSF: does the report say "Not checked"?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
+
+---
+
+<a name="v0-1-98"></a>
+## 0.1.98 — 2026-12-23
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release is mostly a correctness pass over playback, the file formats and the file list. Only the changes you can see or hear are listed.
+
+### New
+
+- **Dolby Atmos playback.** An MP4 whose Dolby Digital Plus carries Atmos plays through Apple's own Atmos renderer,
+  with its heights: select it and press Play, and the DIRECT lamp reads **ATMOS**. Set your speakers in Audio MIDI
+  Setup (Configure Speakers), which is what Apple renders to; without heights there the lamp is amber. Local MP4 files
+  only. See "Dolby Atmos" in the user guide.
+- **Apple Spatial Audio head tracking (AirPods):** a tick in the headphone menu while Apple Spatial Audio is the
+  binaural renderer. Listening only, off by default; renders are never head-tracked.
+
+### Changed
+
+- **Clicking in the Layout list's waveform** moves playback there, and it plays on to the end of the file.
+- **Loop 1 loops a selection.** With Loop 1 on, drag a selection in the waveform and it loops at once; click to
+  clear it and the whole file loops again. Loop All still loops the tracks.
+- **A new look:** raised buttons, a shaded background behind the meters and transport, and with Binaural on the
+  meters sit beside the main fader.
+- **The headphone button names the renderer you are hearing** (Auro, PHRTF or Apple Spatial) while Binaural is
+  on. Its tooltip describes each one, and says so when another renderer had to be used.
+- **Auro plays 7.1.6, 9.1.4 and 9.1.6 on headphones**, folded to 7.1.4 first; PHRTF was used instead before.
+  Binaural exports of these layouts with Auro chosen use Auro too, so they sound different from earlier ones.
+- **Closing the metadata window with unsaved edits asks** whether to save them.
+- **A muted phone (AC Connect) is no longer remembered as the track's level**, so the track does not play silent
+  when chosen again.
+- **Binaural albums are not upmixed at the joins** between files.
+
+### Fixed
+
+- A file's measured loudness, or its rows, could be stored against another file when the selection moved while it
+  was being read or measured.
+- Removing a row that was not selected moved the selection and stopped playback.
+- Closing the Preview left PASS, DoP or Atmos playback running.
+- Saving metadata on a file could lose its Track Number, layout, imported extra columns or artwork, or write back
+  older values over newer ones.
+- Tag edits on WAV files could damage the file's chunk list or move its audio; they no longer do.
+- A gapless join could ignore DoP, Atmos or PASS for the next file, or join to a file that had been moved or removed.
+- Several faults in reading MP4, MKV (chapters, streams), DDP CD-Text and MTFF files, and in the stream cache.
+- AC Connect at quit: a rare crash on a slow connection, and a spurious "busy" message.
+
+Everything in 0.1.97 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Click in the waveform while playing, and drag a selection with Loop 1 on: does it do what you expect?
+- Listen to a 7.1.6 or 9.1.6 master on headphones with Auro: does the fold to 7.1.4 sound right?
+- Click through files quickly while one is still loading or measuring: does each file keep its own rows and loudness?
+- Edit a file's metadata and close the window without saving: are you asked?
+- Play a binaural album gaplessly: is anything upmixed at the joins?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
