@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.0.101](#v1-0-101)** — 2026-12-26
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release is about the channel list: finer waveforms, taller rows, and Solo and Mute that show what they silence.
 - **[1.0.100](#v1-0-100)** — 2026-12-25
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release brings together everything from test builds 0.1.98 and 0.1.99. It is mostly a correctness pass over playback, the file formats and the file list. Only the changes you can see or hear are listed. The main ones: - Dolby Atmos MP4 files play, through Apple's own renderer. - Loop 1 loops a selection, and a click in the waveform moves playback there. - Measure warns when a DSF fails Scarlet Book Annex D.3.
 - **[0.1.99](#v0-1-99)** — 2026-12-24
@@ -207,6 +209,54 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v1-0-101"></a>
+## 1.0.101 — 2026-12-26
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release is about the channel list: finer waveforms, taller rows, and Solo and Mute that show what they silence.
+
+### New
+
+- **View menu.** Track Height, Text Size and Waveform Detail in one place. Text Size and Waveform Detail are the same
+  settings as in Settings > General: change one and the other follows.
+- **Track Height**, for files with more than two channels: **Tiny** (Option-0), **Small** (Option-1, twice as tall) and
+  **Medium** (Option-2, four times). The waveforms grow with the rows, and the size is remembered. The keys can be changed
+  in Keyboard Shortcuts. Mono and stereo files fill the pane as before.
+- **Waveform Detail: Low or High.** High draws the channel list's waveforms more finely, which shows most on taller
+  rows and on large or Retina screens. Low is the default.
+- **Ctrl-click S or M for only this one**, on the channel rows and the meters: it clears the other solos (or mutes) and
+  lights that one. Ctrl-click it again to turn it off.
+
+### Changed
+
+- **Solo shows what it silences.** While a channel is soloed, the M of every channel it silences lights in a dimmer
+  orange, on the channel rows and the meters. Their own mutes are not changed.
+- **The Monitor read-out while Auro-Matic is upmixing** starts with what is being upmixed: "7.1 -> 7.1.4
+  (Auro-Matic)". With a chosen Monitor layout it could read "7.1.4 -> 7.1.4".
+- **Settings no longer has a Name Tags page.** Name tags are for exported file names, and the Player has no Export.
+
+### Fixed
+
+- Scrolling with the pointer over the waveforms now scrolls the channel list.
+
+Everything in 1.0.100 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Set Waveform Detail to High and play a file with many channels (an ADM with 100 or more is best) in a large window:
+  does it stay smooth?
+- Try the three track heights: are they the sizes you want?
+- Ctrl-click S and M on a few channels, and solo one: is it clear what you are hearing?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
