@@ -54,6 +54,7 @@
 <header><h1>Sonic Reference Player — Release Notes</h1></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-0-102"><span class="v">1.0.102</span><span class="d">2026-12-26</span></a></li>
 <li><a href="#v1-0-101"><span class="v">1.0.101</span><span class="d">2026-12-26</span></a></li>
 <li><a href="#v1-0-100"><span class="v">1.0.100</span><span class="d">2026-12-25</span></a></li>
 <li><a href="#v0-1-99"><span class="v">0.1.99</span><span class="d">2026-12-24</span></a></li>
@@ -159,6 +160,18 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-0-102"><h2>1.0.102 <span class="date">2026-12-26</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. A small release: a new way to report a problem, a shorter user guide, and a fix to sample-rate conversion.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. A small release: a new way to report a problem, a shorter user guide, and a fix to sample-rate conversion.</p><h3>New</h3>
+<ul><li><p><strong>Help &gt; Send Report...</strong> opens Sonic Studio's report page in your web browser, with Sonic Reference Player Pro already chosen as the product. Please fill in the rest there. To attach the log, choose <strong>Help &gt; Log File...</strong>: it shows the file in Finder, ready to drag onto the page.</p></li></ul>
+<h3>Changed</h3>
+<ul><li><strong>The user guide is rewritten</strong>: half as long, in plainer words, with short lists and steps, and new pictures of the Settings window and the object view.</li><li><p><strong>Message boxes</strong> use their full width, so long lines and file paths break less often, and their buttons are shaded like the rest of the Player.</p></li></ul>
+<h3>Fixed</h3>
+<ul><li><p><strong>Sample-rate conversion</strong> could, rarely, put out a wrong value. This affects files that are converted because their sample rate differs from the output device's, and headphone listening above 96 kHz.</p></li></ul>
+<p>Everything in 1.0.101 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Choose Help &gt; Send Report...: does the page open, with the right product chosen?</li><li><p>Play a file at a different sample rate from your output device: does it sound clean?</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-0-101"><h2>1.0.101 <span class="date">2026-12-26</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release is about the channel list: finer waveforms, taller rows, and Solo and Mute that show what they silence.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release is about the channel list: finer waveforms, taller rows, and Solo and Mute that show what they silence.</p><h3>New</h3>
 <ul><li><strong>View menu.</strong> Track Height, Text Size and Waveform Detail in one place. Text Size and Waveform Detail are the same settings as in Settings &gt; General: change one and the other follows.</li><li><strong>Track Height</strong>, for files with more than two channels: <strong>Tiny</strong> (Option-0), <strong>Small</strong> (Option-1, twice as tall) and <strong>Medium</strong> (Option-2, four times). The waveforms grow with the rows, and the size is remembered. The keys can be changed in Keyboard Shortcuts. Mono and stereo files fill the pane as before.</li><li><strong>Waveform Detail: Low or High.</strong> High draws the channel list's waveforms more finely, which shows most on taller rows and on large or Retina screens. Low is the default.</li><li><p><strong>Ctrl-click S or M for only this one</strong>, on the channel rows and the meters: it clears the other solos (or mutes) and lights that one. Ctrl-click it again to turn it off.</p></li></ul>
 <h3>Changed</h3>
