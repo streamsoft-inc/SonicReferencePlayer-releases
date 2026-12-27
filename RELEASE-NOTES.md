@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.0.103](#v1-0-103)** — 2026-12-27
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release opens Pyramix PMF files, and corrects playback faults found in a full review of the code.
 - **[1.0.102](#v1-0-102)** — 2026-12-26
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. A small release: a new way to report a problem, a shorter user guide, and a fix to sample-rate conversion.
 - **[1.0.101](#v1-0-101)** — 2026-12-26
@@ -211,6 +213,53 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v1-0-103"></a>
+## 1.0.103 — 2026-12-27
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release opens Pyramix PMF files, and corrects playback faults found in a full review of the code.
+
+### New
+
+- **PMF files** (Pyramix) open, with any number of channels. 32-bit float only for now.
+
+### Fixed
+
+**Playing**
+
+- **AURO-3D**: a file is read again when you turn on Binaural or change to a wider output device. It could play only two
+  channels.
+- **After a file played by PASS, DoP or Dolby Atmos**, the next file, or Loop, now starts.
+- **With PASS on**, a file you had not selected before no longer plays decoded.
+- **Loop**: Loop 1, Loop All and Off no longer stop or turn at the end of an old selection. Clicking a track or chapter row
+  while a selection loops plays that row.
+- **Just after a gapless join**, Pause keeps your place, and `>>|` on the last file no longer starts it again.
+- **The Binaural button** names the renderer you are really hearing.
+
+**Streaming from Artist Connection**
+
+- One failed connection no longer stops every stream from that server for a few seconds.
+- A file replaced on the server is never mixed with the old one.
+- A file you chose to keep stays marked as kept.
+- Quitting is quicker when the network is down.
+
+Everything in 1.0.102 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Play an AURO-3D file on a two-channel output, then turn on Binaural: do you hear all of it?
+- Open a full-length PMF: does it open and play cleanly?
+- Play two files in a row with PASS, DoP or Dolby Atmos: does the second one start?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
