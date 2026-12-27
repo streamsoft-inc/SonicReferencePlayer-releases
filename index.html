@@ -54,6 +54,7 @@
 <header><h1>Sonic Reference Player — Release Notes</h1></header>
 <div class="wrap">
 <nav><input id="filter" type="search" placeholder="Search the notes" aria-label="Search the release notes"><ul id="versions">
+<li><a href="#v1-0-103"><span class="v">1.0.103</span><span class="d">2026-12-27</span></a></li>
 <li><a href="#v1-0-102"><span class="v">1.0.102</span><span class="d">2026-12-26</span></a></li>
 <li><a href="#v1-0-101"><span class="v">1.0.101</span><span class="d">2026-12-26</span></a></li>
 <li><a href="#v1-0-100"><span class="v">1.0.100</span><span class="d">2026-12-25</span></a></li>
@@ -160,6 +161,19 @@
 </ul></nav>
 <main>
 <div id="results" aria-live="polite"><h2 id="results-count"></h2><ol id="results-list"></ol></div>
+<section id="v1-0-103"><h2>1.0.103 <span class="date">2026-12-27</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release opens Pyramix PMF files, and corrects playback faults found in a full review of the code.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release opens Pyramix PMF files, and corrects playback faults found in a full review of the code.</p><h3>New</h3>
+<ul><li><p><strong>PMF files</strong> (Pyramix) open, with any number of channels. 32-bit float only for now.</p></li></ul>
+<h3>Fixed</h3>
+<p><strong>Playing</strong></p>
+<ul><li><strong>AURO-3D</strong>: a file is read again when you turn on Binaural or change to a wider output device. It could play only two channels.</li><li><strong>After a file played by PASS, DoP or Dolby Atmos</strong>, the next file, or Loop, now starts.</li><li><strong>With PASS on</strong>, a file you had not selected before no longer plays decoded.</li><li><strong>Loop</strong>: Loop 1, Loop All and Off no longer stop or turn at the end of an old selection. Clicking a track or chapter row while a selection loops plays that row.</li><li><strong>Just after a gapless join</strong>, Pause keeps your place, and <code>&gt;&gt;|</code> on the last file no longer starts it again.</li><li><p><strong>The Binaural button</strong> names the renderer you are really hearing.</p></li></ul>
+<p><strong>Streaming from Artist Connection</strong></p>
+<ul><li>One failed connection no longer stops every stream from that server for a few seconds.</li><li>A file replaced on the server is never mixed with the old one.</li><li>A file you chose to keep stays marked as kept.</li><li><p>Quitting is quicker when the network is down.</p></li></ul>
+<p>Everything in 1.0.102 is included.</p>
+<hr>
+<p><strong>What we would like to hear from testers</strong></p>
+<ul><li>Play an AURO-3D file on a two-channel output, then turn on Binaural: do you hear all of it?</li><li>Open a full-length PMF: does it open and play cleanly?</li><li><p>Play two files in a row with PASS, DoP or Dolby Atmos: does the second one start?</p></li></ul>
+<hr>
+<p>AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.</p></details></section>
 <section id="v1-0-102"><h2>1.0.102 <span class="date">2026-12-26</span></h2><ul class="headlines"><li>Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. A small release: a new way to report a problem, a shorter user guide, and a fix to sample-rate conversion.</li></ul><details><summary>Full notes</summary><p><strong>Sonic Reference Player Pro.</strong> Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. A small release: a new way to report a problem, a shorter user guide, and a fix to sample-rate conversion.</p><h3>New</h3>
 <ul><li><p><strong>Help &gt; Send Report...</strong> opens Sonic Studio's report page in your web browser, with Sonic Reference Player Pro already chosen as the product. Please fill in the rest there. To attach the log, choose <strong>Help &gt; Log File...</strong>: it shows the file in Finder, ready to drag onto the page.</p></li></ul>
 <h3>Changed</h3>
