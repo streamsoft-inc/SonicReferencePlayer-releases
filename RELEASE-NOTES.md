@@ -5,6 +5,8 @@ Every release, newest first. Each links to its full notes below.
 <a name="versions"></a>
 ## Versions
 
+- **[1.0.104](#v1-0-104)** — 2026-12-27
+  - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release makes Mute easy to read while a Solo is on.
 - **[1.0.103](#v1-0-103)** — 2026-12-27
   - Sonic Reference Player Pro. Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release opens Pyramix PMF files, and corrects playback faults found in a full review of the code.
 - **[1.0.102](#v1-0-102)** — 2026-12-26
@@ -213,6 +215,37 @@ Every release, newest first. Each links to its full notes below.
   - Video files, an About window, and updates where you would look for them.
 - **[0.1.0](#v0-1-0)** — 2026-09-20
   - The first build. Sonic Reference Player opens masters, tells you what they are, and plays them correctly on whatever rig you are sitting in front of. It is soundBlade's Preview window as an application of its own: the same engine, the same decoders, the same metering — with no EDLs, no editing and nothing to accidentally change about the file you were sent.
+
+---
+
+<a name="v1-0-104"></a>
+## 1.0.104 — 2026-12-27
+
+**Sonic Reference Player Pro.** Requires macOS 11 (Big Sur) or later, on Intel or Apple silicon. This release makes Mute easy to read while a Solo is on.
+
+### Changed
+
+- **While a Solo is on, only the channels you muted have a filled orange M.** A channel silenced only by the Solo now shows an
+  orange letter on a dark button. Before, its M was filled in dim orange, so Ctrl-click on **M** (mute only this one) seemed
+  to do nothing during a Solo.
+  - This is the same in the channel rows, the Source meters and the Monitor meters.
+  - Ctrl-click on **M** changes only the mutes: your Solos stay on.
+  - What you hear has not changed. In the channel rows and the Source meters, a mute made during a Solo is heard when the
+    Solo ends.
+
+Everything in 1.0.103 is included.
+
+---
+
+**What we would like to hear from testers**
+
+- Solo one channel, mute two others, then Ctrl-click **M** on a fourth: is only that one filled orange?
+
+---
+
+AURO-3D, Auro-Matic and Auro-Cx are trademarks of Auro Technologies NV.
+
+[Back to the list of versions](#versions)
 
 ---
 
